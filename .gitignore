@@ -66,3 +66,43 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# IAR Embedded Workbench / IAR Studio
+# Keep: *.eww, *.ewp, *.ewd, *.ewt, *.icf, *.board, *.custom_argvars (shared project files)
+Debug/
+Release/
+settings/
+*.dep
+*.ewt.bak
+*.browse
+*.pbd
+*.pbi
+*.pbw
+*.cspy.bat
+*.cspy.ps1
+*.cspy.ini
+*.dnx
+*.map
+*.sim
+*.elf
+*.hex
+*.srec
+*.bin
+*.r79
+*.r43
+*.xcl
+*.lst
+*.xlog
+*.crun
+*.wsdt
+*.dbgdt
+*.ninja_deps
+*.ninja_log
+.ninja_*
+build.ninja
+.vs/
+.vscode/
+.idea/
+CMakeUserPresets.json
+CMakeFiles/
+_deps/
